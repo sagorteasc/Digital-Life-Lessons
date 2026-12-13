@@ -1,17 +1,17 @@
 "use client";
-import { Button } from "@/components/ui/button"
+import { Button } from "@/components/ui/button";
 import navList from "@/constant"
 import Image from "next/image"
 import Link from "next/link"
 import { usePathname } from "next/navigation"
-import { easeInOut, motion } from "motion/react";
+import { motion } from "motion/react";
 
 const DesktopNav = () => {
 
   const pathname = usePathname();
     
   return (
-    <div className="px-6 py-4 font-dm-sans bg-[#F7F0F0] border-b border-[#E3E3D8]">
+    <div className="px-6 py-4 font-dm-sans bg-primary-bg border-b border-[#E3E3D8]">
         <div className="max-w-360 mx-auto flex items-center justify-between">
             <Link href={"/"}>
                 <Image src={'/DesktopLogo.svg'} alt="Nav Logo" width={260} height={40}  />

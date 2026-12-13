@@ -1,5 +1,5 @@
-import React from 'react'
-import DesktopNav from './component/DesktopNav'
+// "use client";
+import DesktopNav from './components/DesktopNav'
 
 const Navbar = () => {
   return (
@@ -7,4 +7,4 @@ const Navbar = () => {
   )
 }
 
-export default Navbar
+export default Navbar;
