@@ -44,7 +44,7 @@ const Slide1 = () => {
 
               <span className="w-37.5 h-37.5 rounded-full bg-secondary-bg block absolute -bottom-5 -right-10" />
 
-              <div className="max-w-72.5 bg-card rounded-[20px] p-5 border border-[#E3E3D8] absolute -left-9 bottom-6 z-11"
+              <div className="max-w-72.5 bg-card rounded-[20px] p-5 border border-divider absolute -left-9 bottom-6 z-11"
                 style={{
                   boxShadow: "0px 8px 24px -2px #2220221A"
                 }}

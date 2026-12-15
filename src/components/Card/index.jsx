@@ -12,12 +12,12 @@ const LessonCard = ({lessons}) => {
                 const Header = design?.component;
 
                 return (
-                    <div key={lesson.id} className="max-w-96 h-full flex flex-col bg-primary-bg border border-[#E3E3D8] rounded-[20px] shadow-[0px_2px_8px_0px_#2220220F]">
+                    <div key={lesson.id} className="max-w-96 h-full flex flex-col bg-card border border-divider rounded-[20px] shadow-[0px_2px_8px_0px_#2220220F]">
                         <div className="flex flex-col flex-1">
                             {Header && <Header lesson={lesson} />}
                             <div className="p-6 flex flex-col flex-1">
                                 <div className="flex items-center justify-between mb-3">
-                                    <div className="flex items-center gap-1.5 border border-[#E3E3D8] rounded-full px-3 py-1.5">
+                                    <div className="flex items-center gap-1.5 border border-divider rounded-full px-3 py-1.5">
                                         <span className="w-2 h-2 rounded-full bg-secondary-bg block" />
                                         <p className="text-primary-text font-medium text-xs leading-4">{lesson.category}</p>
                                     </div>
@@ -43,7 +43,7 @@ const LessonCard = ({lessons}) => {
                                     </div>
                                 }
 
-                                <p className="border-t border-[#E3E3D8]" />
+                                <p className="border-t border-divider" />
 
                                 <div className="mt-auto pt-3">
                                     <div className="flex items-center justify-between">

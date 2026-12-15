@@ -9,6 +9,9 @@
   --color-primary-bg: var(--primary-bg);
   --color-secondary-bg: var(--secondary-bg);
   --color-third-bg: var(--third-bg);
+  --color-pill-bg: var(--pill-bg);
+  --color-card: var(--card);
+  --color-divider: var(--divider);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
@@ -45,8 +48,6 @@
   --color-secondary-text: var(--secondary-text);
   --color-third-text: var(--third-text);
   --color-white-text: var(--white-text);
-  --color-pill-bg: var(--pill-bg);
-  --color-card: var(--card);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
@@ -66,6 +67,7 @@
   --third-bg: #222022;
   --pill-bg: #EDEDE2;
   --card: white;
+  --divider: #E3E3D8;
   --foreground: oklch(0.145 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);

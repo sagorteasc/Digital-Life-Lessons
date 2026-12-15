@@ -11,7 +11,7 @@ const DesktopNav = () => {
   const pathname = usePathname();
     
   return (
-    <div className="px-6 py-4 font-dm-sans bg-primary-bg border-b border-[#E3E3D8]">
+    <div className="px-6 py-4 font-dm-sans bg-primary-bg border-b border-divider">
         <div className="max-w-360 mx-auto flex items-center justify-between">
             <Link href={"/"}>
                 <Image src={'/DesktopLogo.svg'} alt="Nav Logo" width={260} height={40}  />

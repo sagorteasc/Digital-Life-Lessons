@@ -1,3 +1,5 @@
+import { BookOpen, Heart, Lightbulb, Users } from "lucide-react";
+
 export const lessons = [
   {
     id: 1,
@@ -333,5 +335,36 @@ export const lessons = [
     reports: [],
     reportCount: 0,
     shareUrl: "/lessons/10",
+  },
+];
+
+export const whyMattersCardData = [
+  {
+    id: 1,
+    title: "Preserve Your Wisdom",
+    description:
+      "Save meaningful experiences and valuable lessons so you can revisit them anytime.",
+    icon: BookOpen,
+  },
+  {
+    id: 2,
+    title: "Grow Through Reflection",
+    description:
+      "Understand your experiences and turn them into opportunities for personal growth.",
+    icon: Lightbulb,
+  },
+  {
+    id: 3,
+    title: "Learn From Others",
+    description:
+      "Discover real-life insights and perspectives shared by people in the community.",
+    icon: Users,
+  },
+  {
+    id: 4,
+    title: "Inspire Someone",
+    description:
+      "Share your experiences and help others find guidance through your journey.",
+    icon: Heart,
   },
 ];
