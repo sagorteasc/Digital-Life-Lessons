@@ -45,10 +45,11 @@
   --color-secondary-text: var(--secondary-text);
   --color-third-text: var(--third-text);
   --color-white-text: var(--white-text);
+  --color-pill-bg: var(--pill-bg);
+  --color-card: var(--card);
   --color-popover-foreground: var(--popover-foreground);
   --color-popover: var(--popover);
   --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
   --radius-lg: var(--radius);
@@ -63,8 +64,9 @@
   --primary-bg: #F7F0F0;
   --secondary-bg: #C3D809;
   --third-bg: #222022;
-  --foreground: oklch(0.145 0 0);
+  --pill-bg: #EDEDE2;
   --card: white;
+  --foreground: oklch(0.145 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
   --popover-foreground: oklch(0.145 0 0);

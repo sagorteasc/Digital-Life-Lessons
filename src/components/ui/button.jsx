@@ -3,7 +3,7 @@ import { cva } from "class-variance-authority";
 import { cn } from "cn"
 
 const buttonVariants = cva(
-  "inline-flex shrink-0 font-bold text-[15px] leading-5 items-center justify-center cursor-pointer rounded-full whitespace-nowrap leading-none transition-all outline-none",
+  "inline-flex shrink-0 font-bold text-[15px] leading-5 items-center justify-center cursor-pointer rounded-full whitespace-nowrap transition-all outline-none",
   {
     variants: {
       variant     : {

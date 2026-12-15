@@ -43,7 +43,7 @@ const DesktopNav = () => {
             </div>
             <div className="flex items-center gap-2">
                 <motion.div whileHover={{scale: 1.02}} whileTap={{scale:0.95}} transition={{duration: 0.2, ease: "easeInOut"}}>
-                    <Button variant="primary" className={"border-none!"}>Login</Button>
+                    <Button variant="primary" className={"border-none! py-3.5!"}>Login</Button>
                 </motion.div>
                 <motion.div whileHover={{scale: 1.02}} whileTap={{scale:0.95}} transition={{duration: 0.2, ease: "easeInOut"}}>
                     <Button variant="secondary">Sign Up</Button>

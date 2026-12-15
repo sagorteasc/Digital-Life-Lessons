@@ -1,4 +1,5 @@
 import Navbar from "../layouts/navbar";
+import Featured from "./(main)/components/featured";
 import Hero from "./(main)/components/hero";
 
 export default function Home() {
@@ -6,6 +7,7 @@ export default function Home() {
     <div>
       <Navbar/>
       <Hero/>
+      <Featured/>
     </div>
   );
 }
