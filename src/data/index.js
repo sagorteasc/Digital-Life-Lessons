@@ -338,6 +338,37 @@ export const lessons = [
   },
 ];
 
+export const topContributors = [
+  {
+    id: 1,
+    name: "Rahim Ahmed",
+    category: "Personal Growth",
+    weeklyLessonsCreated: 5,
+    totalLessonsCreated: 12,
+  },
+  {
+    id: 2,
+    name: "Nusrat Jahan",
+    category: "Relationships",
+    weeklyLessonsCreated: 4,
+    totalLessonsCreated: 18,
+  },
+  {
+    id: 3,
+    name: "Tanvir Hasan",
+    category: "Career Development",
+    weeklyLessonsCreated: 3,
+    totalLessonsCreated: 9,
+  },
+  {
+    id: 4,
+    name: "Sadia Islam",
+    category: "Life Experiences",
+    weeklyLessonsCreated: 2,
+    totalLessonsCreated: 7,
+  },
+];
+
 export const whyMattersCardData = [
   {
     id: 1,

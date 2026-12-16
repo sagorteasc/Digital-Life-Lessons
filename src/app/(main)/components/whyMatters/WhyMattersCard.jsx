@@ -3,7 +3,7 @@ import { whyMattersCardData } from "@/data"
 
 const WhyMattersCard = () => {
   return (
-    <div className="grid grid-cols-4 auto-rows-fr gap-6 w-fit mx-auto">
+    <div className="grid sm:grid-cols-2 lg:grid-cols-4 auto-rows-fr gap-6 w-fit mx-auto">
         {whyMattersCardData.map((data) => {
             const Icon = data.icon;
 
