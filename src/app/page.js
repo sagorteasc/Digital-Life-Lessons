@@ -1,4 +1,5 @@
 import Navbar from "../layouts/navbar";
+import Favorites from "./(main)/components/favorites";
 import Featured from "./(main)/components/featured";
 import Hero from "./(main)/components/hero";
 import TopContributors from "./(main)/components/topContributors";
@@ -12,6 +13,7 @@ export default function Home() {
       <Featured/>
       <WhyMatters/>
       <TopContributors/>
+      <Favorites/>
     </div>
   );
 }

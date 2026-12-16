@@ -3,7 +3,7 @@ import { Avatar, AvatarFallback } from "../ui/avatar";
 import { Button } from "../ui/button";
 import { ArrowRight, Lock } from "lucide-react";
 
-const LessonCard = ({lessons}) => {
+const LessonCard = ({lessons, cardClassname= ""}) => {
   return (
     <div>
         <div className="font-dm-sans grid sm:grid-cols-2 lg:grid-cols-3 auto-rows-fr gap-6 pt-12 w-fit mx-auto">
@@ -14,7 +14,7 @@ const LessonCard = ({lessons}) => {
                 return (
                     <div key={lesson.id} className="max-w-96 h-full flex flex-col bg-card border border-divider rounded-[20px] shadow-[0px_2px_8px_0px_#2220220F]">
                         <div className="flex flex-col flex-1">
-                            {Header && <Header lesson={lesson} />}
+                            {Header && <Header lesson={lesson} cardClassname={cardClassname} />}
                             <div className="p-6 flex flex-col flex-1">
                                 <div className="flex items-center justify-between mb-3">
                                     <div className="flex items-center gap-1.5 border border-divider rounded-full px-3 py-1.5">

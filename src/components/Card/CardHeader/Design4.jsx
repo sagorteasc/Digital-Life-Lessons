@@ -1,8 +1,8 @@
 import { Star } from "lucide-react"
 
-const Design4 = ({lesson}) => {
+const Design4 = ({lesson, cardClassname= ""}) => {
   return (
-    <div className='font-dm-sans w-full h-46 rounded-t-[20px] overflow-hidden  [corner-top-shape:squircle]'>
+    <div className={`font-dm-sans w-full h-46 rounded-t-[20px] overflow-hidden [corner-top-shape:squircle] ${cardClassname}`}>
         <div className='relative bg-pill-bg w-full h-full'>
             <div>
               <div className="flex absolute top-[24%] left-[6.25%] text-[130px] leading-none text-third-bg">
