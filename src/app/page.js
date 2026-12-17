@@ -1,3 +1,4 @@
+import Footer from "@/layouts/footer";
 import Navbar from "../layouts/navbar";
 import Favorites from "./(main)/components/favorites";
 import Featured from "./(main)/components/featured";
@@ -14,6 +15,7 @@ export default function Home() {
       <WhyMatters/>
       <TopContributors/>
       <Favorites/>
+      <Footer/>
     </div>
   );
 }

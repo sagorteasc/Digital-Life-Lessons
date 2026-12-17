@@ -1,4 +1,4 @@
-const navList = [
+export const navList = [
     {
         name: "Home",
         href: "/",
@@ -18,3 +18,23 @@ const navList = [
 ];
 
 export default navList;
+
+export const footerLink = [
+    {
+        name: "Home",
+        href: "/",
+    },
+    {
+        name: "Public Lessons",
+        href: "/public-lessons",
+    },
+    {
+        name: "Why It Matters",
+        href: "#why-it-matters",
+    },
+    {
+        name: "Pricing",
+        href: "/pricing",
+    },
+    
+];

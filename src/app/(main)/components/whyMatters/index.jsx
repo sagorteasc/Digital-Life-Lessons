@@ -2,7 +2,7 @@ import WhyMattersCard from "./WhyMattersCard"
 
 const WhyMatters = () => {
   return (
-    <div className='px-6 py-24 font-dm-sans bg-primary-bg'>
+    <div id="why-it-matters" className='px-6 py-24 font-dm-sans bg-primary-bg'>
         <div className='max-w-360 mx-auto'>
             <div className="mb-12">
                 <div className="flex items-center justify-center gap-2">
