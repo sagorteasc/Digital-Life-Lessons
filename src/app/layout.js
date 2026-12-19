@@ -1,5 +1,7 @@
 import { Geist, Geist_Mono, DM_Sans, Fraunces } from "next/font/google";
 import "./globals.css";
+import Navbar from "@/layouts/navbar";
+import Footer from "@/layouts/footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -32,7 +34,11 @@ export default function RootLayout({ children }) {
       lang="en"
       className={`${dmSans.variable} ${fraunces.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <Navbar/>
+        {children}
+        <Footer/>
+      </body>
     </html>
   );
 }

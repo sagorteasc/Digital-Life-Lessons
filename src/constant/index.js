@@ -15,6 +15,10 @@ export const navList = [
         name: "Public Lessons",
         href: "/public-lessons",
     },
+    {
+        name: "Pricing",
+        href: "/pricing",
+    },
 ];
 
 export default navList;
