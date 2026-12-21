@@ -1,3 +1,4 @@
+import ComparisonTable from "./components/Comparison"
 import SubscriptionCard from "./components/subscriptionCard"
 
 const Pricing = () => {
@@ -18,6 +19,7 @@ const Pricing = () => {
 
             <div>
               <SubscriptionCard/>
+              <ComparisonTable/>
             </div>
         </div>
     </div>
