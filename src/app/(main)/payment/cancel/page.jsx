@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button"
-import { paymentCancelData, paymentSuccessData } from "@/data"
-import { ArrowRight, Check, X } from "lucide-react"
+import { paymentCancelData} from "@/data"
+import { ArrowRight, X } from "lucide-react"
 import Link from "next/link"
 
 const PaymentCancel = () => {
