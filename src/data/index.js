@@ -1,5 +1,6 @@
 import { BookOpen, Heart, Lightbulb, Users } from "lucide-react";
 
+// replace with the backend data
 export const lessons = [
   {
     id: 1,
@@ -369,6 +370,17 @@ export const topContributors = [
   },
 ];
 
+export const paymentSuccessData = 
+  [
+    { label: "Plan", value: "Premium ⭐" },
+    { label: "Amount paid", value: "৳1500" },
+    { label: "Payment type", value: "One-time payment" },
+    { label: "Access", value: "Lifetime" },
+    { label: "Transaction ID", value: "TEST-8F2A91C4" },
+    { label: "Date", value: "Dec 11, 2026" },
+  ]
+
+// fixed 
 export const whyMattersCardData = [
   {
     id: 1,
@@ -399,3 +411,9 @@ export const whyMattersCardData = [
     icon: Heart,
   },
 ];
+
+export const paymentCancelData = [
+  "You closed the checkout before finishing",
+  "Your card or bank declined the payment",
+  "A network issue interrupted the process",
+]

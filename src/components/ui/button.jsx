@@ -7,11 +7,11 @@ const buttonVariants = cva(
   {
     variants: {
       variant     : {
-        primary: "bg-transparent border border-third-bg text-primary-text pb-[2.5px] h-auto! py-3.5 px-5.5 hover:bg-third-bg hover:text-white active:bg-third-bg/88 active:text-[#F7F7F0]",
+        primary: "bg-transparent border border-third-bg text-primary-text pb-[2.5px] h-auto! py-3.5 px-5.5! hover:bg-third-bg hover:text-white active:bg-third-bg/88 active:text-[#F7F7F0]",
         disable:
           "border-[1.5px] border-third-bg/60 bg-transparent w-full h-auto! py-3.5! px-6.5! text-primary-text/60 hover:cursor-not-allowed",
         secondary:
-          "bg-secondary-bg text-primary-text hover:bg-third-bg hover:text-third-text active:bg-third-bg/88 h-auto! py-3.5 px-5.5",
+          "bg-secondary-bg text-primary-text hover:bg-third-bg hover:text-third-text active:bg-third-bg/88 h-auto! py-3.5 px-5.5!",
         ghost:
           "hover:bg-muted hover:text-foreground aria-expanded:bg-muted aria-expanded:text-foreground dark:hover:bg-muted/50",
         destructive:

@@ -8,7 +8,7 @@ const Pricing = () => {
             <div className="mb-14">
                 <div className="flex items-center justify-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-secondary-bg block" />
-                  <p className="text-xs font-bold leading-4 tracking-[8%]">PRICING</p> 
+                  <p className="text-primary-text text-xs font-bold leading-4 tracking-[8%]">PRICING</p> 
                 </div>
 
                 <div>

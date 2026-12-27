@@ -10,7 +10,7 @@ const Slide3 = () => {
           <div className="space-y-6 max-w-135 mx-auto">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-secondary-bg block" />
-              <p className="text-xs font-bold leading-4 tracking-[8%]">TURN EXPERIENCES INTO WISDOM</p> 
+              <p className="text-primary-text text-xs font-bold leading-4 tracking-[8%]">TURN EXPERIENCES INTO WISDOM</p> 
             </div>
 
             <div>

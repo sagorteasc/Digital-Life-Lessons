@@ -11,7 +11,7 @@ const PricingComparison = () => {
 
       <div className="flex items-center justify-center gap-2">
           <span className="w-2 h-2 rounded-full bg-secondary-bg block" />
-          <p className="text-xs font-bold leading-4 tracking-[8%]">COMPARE PLANS</p> 
+          <p className="text-primary-text text-xs font-bold leading-4 tracking-[8%]">COMPARE PLANS</p> 
       </div>
 
       <div className="mb-10">

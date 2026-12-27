@@ -7,7 +7,7 @@ const WhyMatters = () => {
             <div className="mb-12">
                 <div className="flex items-center justify-center gap-2">
                   <span className="w-2 h-2 rounded-full bg-secondary-bg block" />
-                  <p className="text-xs font-bold leading-4 tracking-[8%]">WHY IT MATTERS</p> 
+                  <p className="text-primary-text text-xs font-bold leading-4 tracking-[8%]">WHY IT MATTERS</p> 
                 </div>
 
                 <div className="flex flex-col items-center justify-center">
