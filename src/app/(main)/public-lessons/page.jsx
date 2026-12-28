@@ -1,9 +1,9 @@
 "use client"
 
 import { useState } from "react"
-import LessonCard from "@/components/Card"
 import { lessons } from "@/data"
 import { Button } from "@/components/ui/button"
+import LessonCard from "@/components/Card"
 
 const PublicLessons = () => {
   const [visibleLessons, setVisibleLessons] = useState(9);

@@ -2,6 +2,7 @@ import CardHeader from "./CardHeader"
 import { Avatar, AvatarFallback } from "../ui/avatar";
 import { Button } from "../ui/button";
 import { ArrowRight, Lock } from "lucide-react";
+import Link from "next/link";
 
 const LessonCard = ({lessons, cardClassname= ""}) => {
   return (
@@ -68,13 +69,17 @@ const LessonCard = ({lessons, cardClassname= ""}) => {
 
                                         <div>
                                             {lesson.accessLevel === "Free" ? 
-                                                <Button variant="primary" className={"px-4.5! py-2.25! text-sm!"}>
-                                                    See Details <ArrowRight size={14} />
-                                                </Button>
+                                                <Link href={`/lessons/${lesson.id}`}>
+                                                    <Button variant="primary" className={"px-4.5! py-2.25! text-sm!"}>
+                                                        See Details <ArrowRight size={14} />
+                                                    </Button>
+                                                </Link>
                                             :
-                                                <Button variant="secondary" className={"px-4.5! py-2.25! text-sm!"}>
-                                                    Upgrade
-                                                </Button>
+                                                <Link href={"/pricing"}>
+                                                    <Button variant="secondary" className={"px-4.5! py-2.25! text-sm!"}>
+                                                        Upgrade
+                                                    </Button>
+                                                </Link>
                                             }
                                         </div>
                                     </div>

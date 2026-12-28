@@ -5,11 +5,10 @@ export const lessons = [
   {
     id: 1,
     title: "Learn to Embrace Failure",
-    description:
-      "Every failure teaches us something valuable. Instead of giving up, learn from your mistakes and use them as motivation to grow. Success often begins with the lessons we learn from failure.",
+    description: "I once spent weeks preparing for something important, only to fall short of my goal. At first, I saw it as wasted effort. Later, I understood how much the experience had taught me about preparation, patience, and persistence. Failure isn't the opposite of progress; it can be part of it.",
     category: "Personal Growth",
     emotionalTone: "Motivational",
-    image: "/images/lessons/embrace-failure.jpg",
+    image: "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 1,
@@ -45,11 +44,10 @@ export const lessons = [
   {
     id: 2,
     title: "Patience Is the Key to Success",
-    description:
-      "Good things take time. Stay patient, keep working, and trust the process even when progress feels slow. Every small step brings you closer to your goals.",
+    description: "I used to expect results immediately whenever I started something new. When progress took longer than expected, I often felt discouraged. Eventually, I learned that meaningful achievements require time and consistent effort. Being patient helped me focus on improving instead of constantly worrying about the results.",
     category: "Mindset",
     emotionalTone: "Motivational",
-    image: "/images/lessons/patience.jpg",
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Premium",
     creatorId: 2,
@@ -85,8 +83,7 @@ export const lessons = [
   {
     id: 3,
     title: "Never Stop Learning",
-    description:
-      "The world keeps changing, and learning helps us adapt, improve, and discover new opportunities. Every new skill opens another door.",
+    description: "When I started learning a new skill, I realized how much I still didn't know. Instead of feeling embarrassed, I became curious and started exploring new ideas. Every book, conversation, and experience taught me something useful. I learned that growth doesn't stop when formal education ends.",
     category: "Career",
     emotionalTone: "Realization",
     image: null,
@@ -116,11 +113,10 @@ export const lessons = [
   {
     id: 4,
     title: "Value the People Around You",
-    description:
-      "Never take genuine relationships for granted. Small acts of kindness, appreciation, and understanding can create meaningful connections.",
+    description: "There was a time when I became so busy with my own responsibilities that I barely made time for the people around me. Later, I realized how much their support meant to me. A simple conversation or thoughtful message can strengthen relationships more than we sometimes realize.",
     category: "Relationships",
     emotionalTone: "Gratitude",
-    image: "/images/lessons/value-people.jpg",
+    image: "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 4,
@@ -147,11 +143,10 @@ export const lessons = [
   {
     id: 5,
     title: "Mistakes Make You Stronger",
-    description:
-      "Mistakes are not the end of your journey. They are opportunities to understand yourself, improve your decisions, and become stronger.",
+    description: "I once made a decision without thinking carefully about its consequences. The outcome wasn't what I expected, but it taught me to slow down and consider my choices. Instead of repeating the same mistake, I used the experience to improve my judgment and become more responsible.",
     category: "Mistakes Learned",
     emotionalTone: "Realization",
-    image: "/images/lessons/mistakes.jpg",
+    image: "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Premium",
     creatorId: 5,
@@ -178,8 +173,7 @@ export const lessons = [
   {
     id: 6,
     title: "Believe in Your Own Journey",
-    description:
-      "Everyone has a different path. Focus on your own progress instead of comparing your journey with others. Your growth is worth celebrating.",
+    description: "I often compared my progress with people who seemed to be achieving more than me. It made my own accomplishments feel less meaningful. Eventually, I understood that everyone has different circumstances and timelines. I started focusing on my personal growth and appreciating each step forward.",
     category: "Personal Growth",
     emotionalTone: "Motivational",
     image: null,
@@ -209,11 +203,10 @@ export const lessons = [
   {
     id: 7,
     title: "Communication Builds Strong Careers",
-    description:
-      "Clear communication helps build trust, teamwork, and better professional relationships. Listening is just as important as speaking.",
+    description: "During a group project, I noticed that misunderstandings created unnecessary problems for everyone. We were working toward the same goal but weren't communicating clearly. Once we started sharing ideas and listening to one another, everything became easier. I learned that good communication is essential for teamwork.",
     category: "Career",
     emotionalTone: "Realization",
-    image: "/images/lessons/communication.jpg",
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 7,
@@ -248,11 +241,10 @@ export const lessons = [
   {
     id: 8,
     title: "Be Thankful for Small Things",
-    description:
-      "Appreciating small moments can help us find more meaning in everyday life. Happiness is often found in things we overlook.",
+    description: "I used to focus mostly on the things I hadn't achieved yet. One day, I started paying attention to ordinary moments, supportive people, and small daily comforts. It changed how I viewed my everyday life. I learned that appreciation doesn't require everything to be perfect.",
     category: "Mindset",
     emotionalTone: "Gratitude",
-    image: "/images/lessons/gratitude.jpg",
+    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 8,
@@ -279,11 +271,10 @@ export const lessons = [
   {
     id: 9,
     title: "Not Every Friendship Lasts Forever",
-    description:
-      "Some people are part of only one chapter of life. Learning to accept change can help us appreciate the memories and move forward.",
+    description: "I once believed that every friendship would remain the same throughout life. As time passed, people followed different paths and some connections naturally became distant. It was difficult to accept at first, but I learned to appreciate the memories without expecting every relationship to last forever.",
     category: "Relationships",
     emotionalTone: "Sad",
-    image: null,
+    image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Premium",
     creatorId: 9,
@@ -310,11 +301,10 @@ export const lessons = [
   {
     id: 10,
     title: "Take Responsibility for Your Choices",
-    description:
-      "Our decisions shape our future. Accept responsibility for your choices and learn from every outcome, whether good or bad.",
+    description: "I once blamed difficult circumstances when something didn't go according to plan. Later, I realized that some of my own decisions had contributed to the outcome. Accepting responsibility wasn't always easy, but it helped me understand my mistakes, make better choices, and take control of my actions.",
     category: "Mistakes Learned",
     emotionalTone: "Realization",
-    image: "/images/lessons/responsibility.jpg",
+    image: "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 10,
@@ -341,11 +331,10 @@ export const lessons = [
   {
     id: 11,
     title: "The Importance of Keeping Promises",
-    description:
-      "I once made a promise to a friend and almost forgot about it. That experience taught me that even small promises matter. Trust is built through consistency.",
+    description: "I once promised a friend that I would help with an important task, but I didn't take the commitment seriously enough. That experience made me understand how disappointing broken promises can be. Since then, I've tried to be more careful with my words and consistent with my commitments.",
     category: "Relationships",
     emotionalTone: "Motivational",
-    image: null,
+    image: "https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 5,
@@ -372,11 +361,10 @@ export const lessons = [
   {
     id: 12,
     title: "Learning to Start Again",
-    description:
-      "A failed attempt once made me question my abilities. Later, I realized that every new beginning gives us another opportunity to learn and improve.",
+    description: "After an unsuccessful attempt at something I cared about, I found it difficult to begin again. I worried that the same result would happen twice. Eventually, I realized that starting over didn't mean losing everything I had learned. Every new attempt gave me another chance to improve.",
     category: "Personal Growth",
     emotionalTone: "Hopeful",
-    image: null,
+    image: "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Premium",
     creatorId: 3,
@@ -403,11 +391,10 @@ export const lessons = [
   {
     id: 13,
     title: "Small Steps Lead to Big Changes",
-    description:
-      "I used to believe that success required big achievements. Over time, I learned that small daily efforts and consistent habits can create meaningful progress.",
+    description: "I once thought meaningful progress required major achievements and dramatic changes. However, I began noticing how small daily habits were improving my work and confidence. Reading a little, practicing regularly, and staying consistent made a difference. I learned that small actions can create lasting results.",
     category: "Career",
     emotionalTone: "Motivational",
-    image: null,
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 7,
@@ -434,11 +421,10 @@ export const lessons = [
   {
     id: 14,
     title: "The Value of Listening Before Speaking",
-    description:
-      "A misunderstanding once happened because I responded too quickly without understanding the other person's perspective. Listening carefully taught me the importance of patience and empathy.",
+    description: "During a conversation, I once responded before fully understanding what another person was trying to explain. My quick reaction created an unnecessary misunderstanding. That experience taught me to listen carefully, ask questions, and consider different perspectives before responding. Sometimes, understanding matters more than having the quickest answer.",
     category: "Relationships",
     emotionalTone: "Reflective",
-    image: null,
+    image: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Premium",
     creatorId: 8,
@@ -465,11 +451,10 @@ export const lessons = [
   {
     id: 15,
     title: "Gratitude Changes Your Perspective",
-    description:
-      "I started paying more attention to the little things I often overlooked. It helped me appreciate everyday moments and recognize the good things already present in my life.",
+    description: "I used to spend a lot of time thinking about what was missing from my life. Gradually, I started recognizing the opportunities, experiences, and people I already had. This simple change in perspective helped me appreciate ordinary days and approach challenges with a more positive attitude.",
     category: "Personal Growth",
     emotionalTone: "Grateful",
-    image: null,
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&h=675",
     visibility: "Public",
     accessLevel: "Free",
     creatorId: 5,
