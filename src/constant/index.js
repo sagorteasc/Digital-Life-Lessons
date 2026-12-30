@@ -4,8 +4,8 @@ export const navList = [
         href: "/",
     },
     {
-        name: "Add Lesson",
-        href: "/add-lesson",
+        name: "Add Lessons",
+        href: "/add-lessons",
     },
     {
         name: "My Lessons",
