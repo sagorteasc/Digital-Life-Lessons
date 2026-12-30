@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Link from "next/link";
 import { lessons } from "@/data";
 import { Button } from "@/components/ui/button";
@@ -10,7 +11,7 @@ import StatusCard from "./statusCard";
 import AuthorCard from "./authorCard";
 import EngagementCard from "./engagementCard";
 
-export default async function LessonPage({ params }) {
+async function LessonContent({ params }) {
   const { id } = await params;
   const lesson = lessons.find((item) => String(item.id) === id);
 
@@ -108,5 +109,13 @@ export default async function LessonPage({ params }) {
 
       </div>
     </div>
+  );
+}
+
+export default function LessonPage({ params }) {
+  return (
+    <Suspense fallback={<div className="min-h-screen bg-primary-bg px-6 py-8" />}>
+      <LessonContent params={params} />
+    </Suspense>
   );
 }

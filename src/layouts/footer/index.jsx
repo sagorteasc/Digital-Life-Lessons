@@ -1,4 +1,5 @@
 "use client";
+import { useSyncExternalStore } from "react";
 import FB from "@/components/Icons/FB"
 import Instagram from "@/components/Icons/Instagram"
 import Linkedin from "@/components/Icons/Linkedin"
@@ -9,8 +10,13 @@ import Link from "next/link"
 import { motion } from "motion/react";
 import { Mail, MapPin } from "lucide-react";
 
+const emptySubscribe = () => () => {};
+const getYear = () => new Date().getFullYear();
+const getServerYear = () => "";
+
 const Footer = () => {
     const socialLinks= [FB, Instagram, Linkedin, X];
+    const year = useSyncExternalStore(emptySubscribe, getYear, getServerYear);
   return (
     <div className='px-6 pt-24 py-8 font-dm-sans bg-third-bg'>
         <div className='max-w-360 mx-auto'>
@@ -80,7 +86,7 @@ const Footer = () => {
             <div className="border-t border-white-text pb-14" />
 
             <div className="flex items-center justify-between">
-              <p className="text-white-text/70 text-[13px] leading-4.5">&copy; {new Date().getFullYear()} Digital Life Lessons. All rights reserved.</p>
+              <p className="text-white-text/70 text-[13px] leading-4.5">&copy; {year} Digital Life Lessons. All rights reserved.</p>
               <p className="text-white-text/70 text-[13px] leading-4.5">Terms & Conditions</p>
             </div>
         </div>
