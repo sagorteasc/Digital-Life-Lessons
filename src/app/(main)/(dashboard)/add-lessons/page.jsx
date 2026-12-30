@@ -19,7 +19,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import Image from "next/image";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ArrowUp } from "lucide-react";
 
 export default function AddLessonPage() {
   const [form, setForm] = useState({
@@ -29,30 +29,69 @@ export default function AddLessonPage() {
     tone: "",
     access: "free",
   });
-  const [image, setImage] = useState("");
+  const [imageFile, setImageFile] = useState(null);
+  const [imagePreview, setImagePreview] = useState("");
   const [message, setMessage] = useState("");
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  
 
   function updateForm(name, value) {
     setForm((current) => ({ ...current, [name]: value }));
   }
 
-  function handleSubmit(event) {
-    event.preventDefault();
-
-    if (
-      !form.title.trim() ||
-      !form.description.trim() ||
-      !form.category ||
-      !form.tone
-    ) {
-      setMessage("Please complete all required fields.");
-      return;
+  async function handleSubmit(e) {
+    e.preventDefault();
+    setMessage("");
+    setIsSubmitting(true);
+  
+    try {
+      const data = new FormData();
+  
+      data.append("title", form.title);
+      data.append("description", form.description);
+      data.append("category", form.category);
+      data.append("tone", form.tone);
+      data.append("access", form.access);
+  
+      if (imageFile) {
+        data.append("image", imageFile); 
+      }
+  
+      const res = await fetch("http://localhost:8000/addLesson", {
+        method: "POST",
+        // headers: {
+        //   Authorization: `Bearer ${token}`,
+        // },
+        body: data,
+      });
+  
+      const result = await res.json();
+  
+      if (!res.ok) {
+        throw new Error(result?.message || "Could not add lesson.");
+      }
+  
+      setMessage("Lesson added successfully.");
+      setForm({
+        title: "",
+        description: "",
+        category: "",
+        tone: "",
+        access: "free",
+      });
+      setImageFile(null);
+      setImagePreview("");
+      const imageInput = document.getElementById("image");
+      if (imageInput) imageInput.value = "";
+    } 
+    catch (error) {
+      setMessage(error.message || "Could not add lesson. Please try again.");
+    } 
+    finally {
+      setIsSubmitting(false);
     }
-
-    // Replace with your backend request later.
-    console.log({ ...form, image });
-    setMessage("Lesson draft is ready.");
   }
+
 
   function handleCancel() {
     setForm({
@@ -62,7 +101,8 @@ export default function AddLessonPage() {
       tone: "",
       access: "free",
     });
-    setImage("");
+    setImageFile(null);
+    setImagePreview("");
     setMessage("");
   }
 
@@ -129,11 +169,11 @@ export default function AddLessonPage() {
                           <SelectValue placeholder="Choose Category" />
                         </SelectTrigger>
                         <SelectContent>
+                          <SelectItem value="personal-growth">Personal Growth</SelectItem>
                           <SelectItem value="career">Career</SelectItem>
                           <SelectItem value="relationships">Relationships</SelectItem>
-                          <SelectItem value="personal-growth">Personal Growth</SelectItem>
-                          <SelectItem value="family">Family</SelectItem>
-                          <SelectItem value="other">Other</SelectItem>
+                          <SelectItem value="mindset">Mindset</SelectItem>
+                          <SelectItem value="mistakes-learned">Mistakes Learned</SelectItem>
                         </SelectContent>
                       </Select>
                     </div>
@@ -148,10 +188,10 @@ export default function AddLessonPage() {
                           <SelectValue placeholder="Choose Tone" />
                         </SelectTrigger>
                         <SelectContent>
-                          <SelectItem value="reflective">Reflective</SelectItem>
-                          <SelectItem value="hopeful">Hopeful</SelectItem>
-                          <SelectItem value="honest">Honest</SelectItem>
-                          <SelectItem value="encouraging">Encouraging</SelectItem>
+                          <SelectItem value="motivational">Motivational</SelectItem>
+                          <SelectItem value="sad">Sad</SelectItem>
+                          <SelectItem value="realization">Realization</SelectItem>
+                          <SelectItem value="gratitude">Gratitude</SelectItem>
                         </SelectContent>
                       </Select>
                     </div>
@@ -171,18 +211,18 @@ export default function AddLessonPage() {
                       htmlFor="image"
                       className="flex min-h-37.5 cursor-pointer flex-col items-center justify-center rounded-xl border border-dashed border-secondary-text/60 bg-primary-bg px-2 py-1 text-center hover:border-primary-text"
                     >
-                      {image ? (
-                        <Image
-                          src={image}
-                          alt="Featured image preview"
-                          width={618}
-                          height={156}
-                          className="max-h-36 w-full max-w-full rounded-lg object-cover"
-                        />
-                      ) : (
+                      {imagePreview ? (
+                          <Image
+                            src={imagePreview}
+                            alt="Featured image preview"
+                            width={618}
+                            height={156}
+                            className="max-h-36 w-full max-w-full rounded-lg object-cover"
+                          />
+                        ) : (
                         <>
                           <span className="mb-3 grid size-10 place-items-center rounded-full bg-third-bg text-lg text-third-text">
-                            ↑
+                            <ArrowUp size={16} />
                           </span>
                           <span className="text-sm font-semibold">
                             Click to upload or drag and drop
@@ -197,13 +237,31 @@ export default function AddLessonPage() {
                     <Input
                       id="image"
                       type="file"
-                      accept="image/*"
+                      accept="image/png,image/jpeg,image/webp"
                       className="sr-only"
                       onChange={(e) => {
                         const file = e.target.files?.[0];
-                        setImage(file ? URL.createObjectURL(file) : "");
+                    
+                        if (!file) {
+                          setImageFile(null);
+                          setImagePreview("");
+                          return;
+                        }
+                    
+                        if (file.size > 5 * 1024 * 1024) {
+                          setMessage("Image must be 5 MB or smaller.");
+                          e.target.value = "";
+                          setImageFile(null);
+                          setImagePreview("");
+                          return;
+                        }
+                    
+                        setMessage("");
+                        setImageFile(file);
+                        setImagePreview(URL.createObjectURL(file));
                       }}
                     />
+
                   </div>
                   
                   <div className="space-y-2">
@@ -266,10 +324,7 @@ export default function AddLessonPage() {
                       Submit Lesson <span className="ml-2"><ArrowRight size={16} /></span>
                     </Button>
               
-                    <Button variant="primary"
-                      onClick={handleCancel}
-                      className="h-11 rounded-full border-primary-text px-6 text-sm"
-                    >
+                    <Button type="button" variant="primary" onClick={handleCancel}>
                       Cancel
                     </Button>
                   </div>
